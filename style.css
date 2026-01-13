@@ -1,0 +1,44 @@
+@media(min-width:992px){
+.body{background: linear-gradient(to right, rgb(255, 38, 0), rgb(255, 136, 0));height:100vh;width:100%;display: flex;justify-content: center;align-items: center;}
+.card{position: relative; height:700px;width:1000px;background: linear-gradient(to right, rgb(157, 255, 0), green);border-radius: 30px;box-shadow: 0 0 16px 0px black;}
+.header{height:30%;width:100%;background-color: white;border-radius: 30px 30px 0 0;margin-top: 0;display: flex;justify-content:center;align-items:center;}
+.hr{height:5px;margin:0;background:radial-gradient(rgb(0, 0, 0) 1%,white); position: relative;}
+.pic{height:300px;width:300px;position: absolute;margin-left: 100px;border-radius: 50%;margin-top:-210px;border:5px solid rgb(255, 255, 255);transition: all 1s ease;}
+.h2{font-family:"Tiro Bangla";font-size: 58px;margin-left: 220px;display: flex;flex-direction: column;gap:1px;margin-top: 70px;font-weight:bold;}
+.h1{font-family:"Tiro Bangla";font-size: 25px;margin-left: 10px;font-weight: bold;margin-top: 2px;}
+.txt{font-family:"Tiro Bangla";font-size: 25px;margin-top: 180px;padding: 35px 60px;margin-top: 60px;color: rgb(0, 0, 0);font-weight: bold;}
+.hr2{height:2px;margin:0;background:linear-gradient(to right, rgb(157, 255, 0),green);}
+.footer{height:23%;width:100%; display:flex;background-color: transparent;justify-content:center;align-items: center;gap:10px}
+.btn{height:90px;width:290px;border-radius: 10px;margin-top: -29px;transition: all 0.2s ease;}
+.btn h2{margin-left:70px;font-family: "Lexend";color:white;font-size: 26px;position:relative}
+.pic:hover{height:300px;width:300px;position: absolute;margin-left: 100px;border-radius: 50%;margin-top:-210px;border:5px solid rgb(255, 51, 0);}
+.fa-brands{position: absolute;margin-left:-155px;font-size: 55px;margin-top: -34px;color:white}
+.fa-solid {position: absolute;font-size: 53px;margin-top: -30px;color:white;margin-left: 490px;}
+.fa-phone{position: absolute;font-size: 50px;margin-top: -30px;color:white;margin-left: -690px;}
+}
+.btn:hover{height:90px;width:290px;border-radius: 10px;margin-top: -29px;border:3px solid white;cursor: pointer;}
+
+
+@media(max-width:575px){
+    .body{background-color: white;height:100vh;width:100%;display: flex;justify-content: center;align-items: center;flex-direction: column;margin:0;padding:0}
+ .card{position: relative; height:100vh;width:100%;background: linear-gradient(to bottom, rgb(255, 94, 0), rgb(255, 60, 0));}
+
+ .header{height:25%;width:100%;background-color: white;margin-top: 0;display: flex;justify-content:center;align-items:center;}
+ 
+ 
+ .hr{height:5px;margin:0;background:radial-gradient(rgb(0, 0, 0) 1%,white); position: relative;}
+ .pic{height:250px;width:250px;position: absolute;margin-left: 90px;border-radius: 50%;margin-top:-150px;border:5px solid rgb(255, 255, 255);transition: all 1s ease;}
+ .h2{font-family:"Tiro Bangla";font-size: 58px;margin-left: 220px;display: flex;flex-direction: column;gap:1px;margin-top: 70px;font-weight:bold;}
+ .h1{font-family:"Tiro Bangla";font-size: 25px;margin-left: 10px;font-weight: bold;margin-top: 2px;}
+ .txt{font-family:"Tiro Bangla";font-size: 25px;margin-top: 180px;padding: 35px 60px;margin-top: 60px;color: rgb(0, 0, 0);font-weight: bold;}
+ .hr2{height:2px;margin:0;background:linear-gradient(to right, rgb(157, 255, 0),green);}
+ .footer{height:23%;width:100%; display:flex;background-color: transparent;justify-content:center;align-items: center;gap:10px}
+ .btn{height:90px;width:290px;border-radius: 10px;margin-top: -29px;transition: all 0.2s ease;}
+ .btn h2{margin-left:70px;font-family: "Lexend";color:white;font-size: 26px;position:relative}
+ .pic:hover{height:300px;width:300px;position: absolute;margin-left: 100px;border-radius: 50%;margin-top:-210px;border:5px solid rgb(255, 51, 0);}
+ .fa-brands{position: absolute;margin-left:-155px;font-size: 55px;margin-top: -34px;color:white}
+ .fa-solid {position: absolute;font-size: 53px;margin-top: -30px;color:white;margin-left: 490px;}
+ .fa-phone{position: absolute;font-size: 50px;margin-top: -30px;color:white;margin-left: -690px;}
+
+ .btn:hover{height:90px;width:290px;border-radius: 10px;margin-top: -29px;border:3px solid white;cursor: pointer;}
+}
